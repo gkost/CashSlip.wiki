@@ -1,1 +1,1 @@
-[Main Page with cash slips](https://github.com/gkost/CashSlip/blob/master/images/editPage.png)
+![Main Page with cash slips](https://github.com/gkost/CashSlip/blob/master/images/editPage.png)
